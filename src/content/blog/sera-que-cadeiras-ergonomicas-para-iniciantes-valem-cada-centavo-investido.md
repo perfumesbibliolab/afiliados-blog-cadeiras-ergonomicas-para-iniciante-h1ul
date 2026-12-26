@@ -2,7 +2,7 @@
 title: "Será Que Cadeiras Ergonômicas para Iniciantes Valem Cada Centavo Investido?"
 description: "Será Que Cadeiras Ergonômicas para Iniciantes Valem Cada Centavo Investido?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-cadeiras-ergonomicas-para-iniciantes-valem-cada-centavo-investido.jpg"
+heroImage: "https://images.pexels.com/photos/8101610/pexels-photo-8101610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "conforto trabalho remoto"

@@ -2,7 +2,7 @@
 title: "Análise Detalhada: Cadeiras Ergonômicas para Iniciantes vs Modelos Avançados"
 description: "Análise Detalhada: Cadeiras Ergonômicas para Iniciantes vs Modelos Avançados"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-detalhada-cadeiras-ergonomicas-para-iniciantes-vs-modelos-avancados.jpg"
+heroImage: "https://images.pexels.com/photos/8353837/pexels-photo-8353837.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "saúde ocupacional"

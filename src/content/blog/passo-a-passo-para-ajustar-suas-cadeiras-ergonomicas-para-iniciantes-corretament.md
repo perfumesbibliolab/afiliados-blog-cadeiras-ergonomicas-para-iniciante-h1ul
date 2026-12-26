@@ -2,7 +2,7 @@
 title: "Passo a Passo Para Ajustar Suas Cadeiras Ergonômicas para Iniciantes Corretamente"
 description: "Passo a Passo Para Ajustar Suas Cadeiras Ergonômicas para Iniciantes Corretamente"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-para-ajustar-suas-cadeiras-ergonomicas-para-iniciantes-corretament.jpg"
+heroImage: "https://images.pexels.com/photos/31236092/pexels-photo-31236092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras-ergonomicas"
   - "postura-correta-no-trabalho"

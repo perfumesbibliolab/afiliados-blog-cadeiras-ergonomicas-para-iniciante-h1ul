@@ -2,7 +2,7 @@
 title: "Cadeiras Ergonômicas para Iniciantes: Como Escolher Sem Errar na Primeira Compra"
 description: "Cadeiras Ergonômicas para Iniciantes: Como Escolher Sem Errar na Primeira Compra"
 pubDate: "2026-12-26"
-heroImage: "/images/cadeiras-ergonomicas-para-iniciantes-como-escolher-sem-errar-na-primeira-compra.jpg"
+heroImage: "https://images.pexels.com/photos/31236091/pexels-photo-31236091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "conforto"

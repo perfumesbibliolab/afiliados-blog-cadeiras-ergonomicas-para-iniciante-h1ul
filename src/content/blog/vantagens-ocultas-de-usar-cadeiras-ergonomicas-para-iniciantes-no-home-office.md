@@ -2,7 +2,7 @@
 title: "Vantagens Ocultas de Usar Cadeiras Ergonômicas para Iniciantes No Home Office"
 description: "Vantagens Ocultas de Usar Cadeiras Ergonômicas para Iniciantes No Home Office"
 pubDate: "2026-12-26"
-heroImage: "/images/vantagens-ocultas-de-usar-cadeiras-ergonomicas-para-iniciantes-no-home-office.jpg"
+heroImage: "https://images.pexels.com/photos/28350929/pexels-photo-28350929.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "homeoffice"

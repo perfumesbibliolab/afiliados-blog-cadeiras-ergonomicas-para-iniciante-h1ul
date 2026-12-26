@@ -2,7 +2,7 @@
 title: "Dicas de Ouro Para Identificar Cadeiras Ergonômicas para Iniciantes de Boa Qualidade"
 description: "Dicas de Ouro Para Identificar Cadeiras Ergonômicas para Iniciantes de Boa Qualidade"
 pubDate: "2026-12-26"
-heroImage: "/images/dicas-de-ouro-para-identificar-cadeiras-ergonomicas-para-iniciantes-de-boa-quali.jpg"
+heroImage: "https://images.pexels.com/photos/28706297/pexels-photo-28706297.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "saúde ocupacional"

@@ -2,7 +2,7 @@
 title: "Por Onde Começar Ao Buscar Cadeiras Ergonômicas para Iniciantes em 2024?"
 description: "Por Onde Começar Ao Buscar Cadeiras Ergonômicas para Iniciantes em 2024?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-onde-comecar-ao-buscar-cadeiras-ergonomicas-para-iniciantes-em-2024.jpg"
+heroImage: "https://images.pexels.com/photos/8101610/pexels-photo-8101610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "iniciantes em 2024"

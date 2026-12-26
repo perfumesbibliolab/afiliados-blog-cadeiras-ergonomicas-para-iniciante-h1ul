@@ -2,7 +2,7 @@
 title: "Como Cuidar e Manter Suas Cadeiras Ergonômicas para Iniciantes Durando Anos"
 description: "Como Cuidar e Manter Suas Cadeiras Ergonômicas para Iniciantes Durando Anos"
 pubDate: "2026-12-26"
-heroImage: "/images/como-cuidar-e-manter-suas-cadeiras-ergonomicas-para-iniciantes-durando-anos.jpg"
+heroImage: "https://images.pexels.com/photos/12278561/pexels-photo-12278561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "manutenção de móveis"

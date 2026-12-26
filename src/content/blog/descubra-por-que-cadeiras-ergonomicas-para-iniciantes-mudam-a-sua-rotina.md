@@ -2,7 +2,7 @@
 title: "Descubra Por Que Cadeiras Ergonômicas para Iniciantes Mudam a Sua Rotina"
 description: "Descubra Por Que Cadeiras Ergonômicas para Iniciantes Mudam a Sua Rotina"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-por-que-cadeiras-ergonomicas-para-iniciantes-mudam-a-sua-rotina.jpg"
+heroImage: "https://images.pexels.com/photos/31726669/pexels-photo-31726669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicasiniciantes"
   - "bemestartrabalho"

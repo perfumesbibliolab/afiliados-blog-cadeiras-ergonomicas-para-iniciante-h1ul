@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Cadeiras Ergonômicas para Iniciantes Que Ninguém Te Conta"
 description: "Mitos e Verdades Sobre Cadeiras Ergonômicas para Iniciantes Que Ninguém Te Conta"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-cadeiras-ergonomicas-para-iniciantes-que-ninguem-te-conta.jpg"
+heroImage: "https://images.pexels.com/photos/295480/pexels-photo-295480.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "postura correta"

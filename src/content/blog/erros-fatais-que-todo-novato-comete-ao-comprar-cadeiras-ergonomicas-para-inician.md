@@ -2,7 +2,7 @@
 title: "Erros Fatais Que Todo Novato Comete Ao Comprar Cadeiras Ergonômicas para Iniciantes"
 description: "Erros Fatais Que Todo Novato Comete Ao Comprar Cadeiras Ergonômicas para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-fatais-que-todo-novato-comete-ao-comprar-cadeiras-ergonomicas-para-inician.jpg"
+heroImage: "https://images.pexels.com/photos/31236092/pexels-photo-31236092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonomicas"
   - "saúde do trabalhador"

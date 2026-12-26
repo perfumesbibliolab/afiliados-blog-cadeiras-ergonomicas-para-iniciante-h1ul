@@ -2,7 +2,7 @@
 title: "Qual a Melhor Opção de Cadeiras Ergonômicas para Iniciantes no Mercado Atual?"
 description: "Qual a Melhor Opção de Cadeiras Ergonômicas para Iniciantes no Mercado Atual?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-a-melhor-opcao-de-cadeiras-ergonomicas-para-iniciantes-no-mercado-atual.jpg"
+heroImage: "https://images.pexels.com/photos/31236090/pexels-photo-31236090.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonomicas"
   - "melhor opção de cadeira"
