@@ -2,7 +2,7 @@
 title: "Manual definitivo sobre Cadeiras Ergonômicas para Iniciantes como escolher para quem passa 8h sentado"
 description: "Manual definitivo sobre Cadeiras Ergonômicas para Iniciantes como escolher para quem passa 8h sentado"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-definitivo-sobre-cadeiras-ergonomicas-para-iniciantes-como-escolher-para-.jpg"
+heroImage: "https://images.pexels.com/photos/30836165/pexels-photo-30836165.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ergonomia no trabalho"
   - "cadeiras de escritório"

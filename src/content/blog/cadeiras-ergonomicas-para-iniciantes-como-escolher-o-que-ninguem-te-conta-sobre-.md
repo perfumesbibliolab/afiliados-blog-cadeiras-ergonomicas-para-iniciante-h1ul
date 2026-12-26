@@ -2,7 +2,7 @@
 title: "Cadeiras Ergonômicas para Iniciantes como escolher: O que ninguém te conta sobre postura no home office"
 description: "Cadeiras Ergonômicas para Iniciantes como escolher: O que ninguém te conta sobre postura no home office"
 pubDate: "2026-12-26"
-heroImage: "/images/cadeiras-ergonomicas-para-iniciantes-como-escolher-o-que-ninguem-te-conta-sobre-.jpg"
+heroImage: "https://images.pexels.com/photos/20648395/pexels-photo-20648395.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "home office"

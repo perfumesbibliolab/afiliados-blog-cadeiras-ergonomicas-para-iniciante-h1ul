@@ -2,7 +2,7 @@
 title: "Revelações chocantes sobre Cadeiras Ergonômicas para Iniciantes como escolher que mudam tudo"
 description: "Revelações chocantes sobre Cadeiras Ergonômicas para Iniciantes como escolher que mudam tudo"
 pubDate: "2026-12-26"
-heroImage: "/images/revelacoes-chocantes-sobre-cadeiras-ergonomicas-para-iniciantes-como-escolher-qu.jpg"
+heroImage: "https://images.pexels.com/photos/31726663/pexels-photo-31726663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "escolha de cadeira"

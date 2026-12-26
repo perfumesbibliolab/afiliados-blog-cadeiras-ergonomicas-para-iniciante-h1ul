@@ -2,7 +2,7 @@
 title: "Erros fatais ao pesquisar Cadeiras Ergonômicas para Iniciantes como escolher e como evitá-los hoje"
 description: "Erros fatais ao pesquisar Cadeiras Ergonômicas para Iniciantes como escolher e como evitá-los hoje"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-fatais-ao-pesquisar-cadeiras-ergonomicas-para-iniciantes-como-escolher-e-c.jpg"
+heroImage: "https://images.pexels.com/photos/18435547/pexels-photo-18435547.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cadeiras Ergonômicas"
   - "Escolha de Produtos"

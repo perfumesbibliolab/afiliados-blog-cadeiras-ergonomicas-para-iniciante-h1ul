@@ -2,7 +2,7 @@
 title: "Como dominar Cadeiras Ergonômicas para Iniciantes como escolher sem gastar uma fortuna em marcas famosas"
 description: "Como dominar Cadeiras Ergonômicas para Iniciantes como escolher sem gastar uma fortuna em marcas famosas"
 pubDate: "2026-12-26"
-heroImage: "/images/como-dominar-cadeiras-ergonomicas-para-iniciantes-como-escolher-sem-gastar-uma-f.jpg"
+heroImage: "https://images.pexels.com/photos/18435547/pexels-photo-18435547.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "conforto no trabalho"

@@ -2,7 +2,7 @@
 title: "Comparativo revelador: O impacto de Cadeiras Ergonômicas para Iniciantes como escolher na sua produtividade"
 description: "Comparativo revelador: O impacto de Cadeiras Ergonômicas para Iniciantes como escolher na sua produtividade"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-revelador-o-impacto-de-cadeiras-ergonomicas-para-iniciantes-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/31236090/pexels-photo-31236090.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "iniciantes"

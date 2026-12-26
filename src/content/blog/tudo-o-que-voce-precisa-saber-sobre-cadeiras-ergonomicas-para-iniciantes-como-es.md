@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber sobre Cadeiras Ergonômicas para Iniciantes como escolher em 5 minutos"
 description: "Tudo o que você precisa saber sobre Cadeiras Ergonômicas para Iniciantes como escolher em 5 minutos"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-cadeiras-ergonomicas-para-iniciantes-como-es.jpg"
+heroImage: "https://images.pexels.com/photos/31726673/pexels-photo-31726673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ergonomia"
   - "cadeiras ergonomicas"

@@ -2,7 +2,7 @@
 title: "Mitos e verdades desvendados sobre Cadeiras Ergonômicas para Iniciantes como escolher no Brasil"
 description: "Mitos e verdades desvendados sobre Cadeiras Ergonômicas para Iniciantes como escolher no Brasil"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-desvendados-sobre-cadeiras-ergonomicas-para-iniciantes-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/1957477/pexels-photo-1957477.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "conforto no trabalho"

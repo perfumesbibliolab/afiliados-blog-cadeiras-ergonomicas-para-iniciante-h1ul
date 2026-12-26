@@ -2,7 +2,7 @@
 title: "Por que Cadeiras Ergonômicas para Iniciantes como escolher é o segredo que os gamers ignoram"
 description: "Por que Cadeiras Ergonômicas para Iniciantes como escolher é o segredo que os gamers ignoram"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-cadeiras-ergonomicas-para-iniciantes-como-escolher-e-o-segredo-que-os-ga.jpg"
+heroImage: "https://images.pexels.com/photos/31726663/pexels-photo-31726663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ergonomia"
   - "cadeiras de jogo"

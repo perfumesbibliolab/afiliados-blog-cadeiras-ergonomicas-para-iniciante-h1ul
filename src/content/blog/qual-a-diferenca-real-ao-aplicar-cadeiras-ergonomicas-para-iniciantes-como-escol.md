@@ -2,7 +2,7 @@
 title: "Qual a diferença real ao aplicar Cadeiras Ergonômicas para Iniciantes como escolher no seu escritório?"
 description: "Qual a diferença real ao aplicar Cadeiras Ergonômicas para Iniciantes como escolher no seu escritório?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-a-diferenca-real-ao-aplicar-cadeiras-ergonomicas-para-iniciantes-como-escol.jpg"
+heroImage: "https://images.pexels.com/photos/28461046/pexels-photo-28461046.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cadeiras Ergonômicas"
   - "Saúde E Ergonomia No Trabalho"

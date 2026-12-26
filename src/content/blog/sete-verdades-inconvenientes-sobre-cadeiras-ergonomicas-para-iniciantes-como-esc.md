@@ -2,7 +2,7 @@
 title: "Sete verdades inconvenientes sobre Cadeiras Ergonômicas para Iniciantes como escolher reveladas por especialistas"
 description: "Sete verdades inconvenientes sobre Cadeiras Ergonômicas para Iniciantes como escolher reveladas por especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/sete-verdades-inconvenientes-sobre-cadeiras-ergonomicas-para-iniciantes-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/31236091/pexels-photo-31236091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "saúde ocupacional"

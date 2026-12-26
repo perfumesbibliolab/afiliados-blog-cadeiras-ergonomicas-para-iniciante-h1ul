@@ -2,7 +2,7 @@
 title: "Desvendando os mistérios de Cadeiras Ergonômicas para Iniciantes como escolher para aliviar a fadiga diária"
 description: "Desvendando os mistérios de Cadeiras Ergonômicas para Iniciantes como escolher para aliviar a fadiga diária"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-os-misterios-de-cadeiras-ergonomicas-para-iniciantes-como-escolher-p.jpg"
+heroImage: "https://images.pexels.com/photos/13047847/pexels-photo-13047847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "confortoestudio"

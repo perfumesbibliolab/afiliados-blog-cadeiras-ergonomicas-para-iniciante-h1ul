@@ -2,7 +2,7 @@
 title: "Descubra como Cadeiras Ergonômicas para Iniciantes como escolher pode transformar suas costas em pouco tempo"
 description: "Descubra como Cadeiras Ergonômicas para Iniciantes como escolher pode transformar suas costas em pouco tempo"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-como-cadeiras-ergonomicas-para-iniciantes-como-escolher-pode-transforma.jpg"
+heroImage: "https://images.pexels.com/photos/31726673/pexels-photo-31726673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "iniciantes em home office"

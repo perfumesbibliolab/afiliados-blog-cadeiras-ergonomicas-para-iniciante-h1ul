@@ -2,7 +2,7 @@
 title: "Investindo em Cadeiras Ergonômicas para Iniciantes como escolher: Vale a pena para quem está começando?"
 description: "Investindo em Cadeiras Ergonômicas para Iniciantes como escolher: Vale a pena para quem está começando?"
 pubDate: "2026-12-26"
-heroImage: "/images/investindo-em-cadeiras-ergonomicas-para-iniciantes-como-escolher-vale-a-pena-par.jpg"
+heroImage: "https://images.pexels.com/photos/13047847/pexels-photo-13047847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ergonomia"
   - "Cadeiras"

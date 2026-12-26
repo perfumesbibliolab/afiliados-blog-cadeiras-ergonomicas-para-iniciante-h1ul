@@ -2,7 +2,7 @@
 title: "Desmistificando Cadeiras Ergonômicas para Iniciantes como escolher com dicas práticas de ergonomia"
 description: "Desmistificando Cadeiras Ergonômicas para Iniciantes como escolher com dicas práticas de ergonomia"
 pubDate: "2026-12-26"
-heroImage: "/images/desmistificando-cadeiras-ergonomicas-para-iniciantes-como-escolher-com-dicas-pra.jpg"
+heroImage: "https://images.pexels.com/photos/20648395/pexels-photo-20648395.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonomicas"
   - "conforto no trabalho"

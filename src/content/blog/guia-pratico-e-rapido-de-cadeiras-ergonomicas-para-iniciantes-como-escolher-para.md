@@ -2,7 +2,7 @@
 title: "Guia prático e rápido de Cadeiras Ergonômicas para Iniciantes como escolher para leigos absolutos"
 description: "Guia prático e rápido de Cadeiras Ergonômicas para Iniciantes como escolher para leigos absolutos"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-pratico-e-rapido-de-cadeiras-ergonomicas-para-iniciantes-como-escolher-para.jpg"
+heroImage: "https://images.pexels.com/photos/5483052/pexels-photo-5483052.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "escolha de produtos"

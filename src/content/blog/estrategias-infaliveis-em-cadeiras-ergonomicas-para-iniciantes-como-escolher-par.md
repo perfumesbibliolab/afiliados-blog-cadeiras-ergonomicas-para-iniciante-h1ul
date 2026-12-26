@@ -2,7 +2,7 @@
 title: "Estratégias infalíveis em Cadeiras Ergonômicas para Iniciantes como escolher para posture perfeita"
 description: "Estratégias infalíveis em Cadeiras Ergonômicas para Iniciantes como escolher para posture perfeita"
 pubDate: "2026-12-26"
-heroImage: "/images/estrategias-infaliveis-em-cadeiras-ergonomicas-para-iniciantes-como-escolher-par.jpg"
+heroImage: "https://images.pexels.com/photos/31726674/pexels-photo-31726674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "postura perfeita"

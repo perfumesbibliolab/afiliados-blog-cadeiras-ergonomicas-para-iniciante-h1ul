@@ -2,7 +2,7 @@
 title: "Análise definitiva: Cadeiras Ergonômicas para Iniciantes como escolher vale cada centavo investido?"
 description: "Análise definitiva: Cadeiras Ergonômicas para Iniciantes como escolher vale cada centavo investido?"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-definitiva-cadeiras-ergonomicas-para-iniciantes-como-escolher-vale-cada-.jpg"
+heroImage: "https://images.pexels.com/photos/32260117/pexels-photo-32260117.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonomicas"
   - "conforto no trabalho"

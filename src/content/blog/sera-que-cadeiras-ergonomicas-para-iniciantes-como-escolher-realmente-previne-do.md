@@ -2,7 +2,7 @@
 title: "Será que Cadeiras Ergonômicas para Iniciantes como escolher realmente previne dores lombares crônicas?"
 description: "Será que Cadeiras Ergonômicas para Iniciantes como escolher realmente previne dores lombares crônicas?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-cadeiras-ergonomicas-para-iniciantes-como-escolher-realmente-previne-do.jpg"
+heroImage: "https://images.pexels.com/photos/31236092/pexels-photo-31236092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "dor nas costas"

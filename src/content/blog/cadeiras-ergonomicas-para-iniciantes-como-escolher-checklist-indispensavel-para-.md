@@ -2,7 +2,7 @@
 title: "Cadeiras Ergonômicas para Iniciantes como escolher: Checklist indispensável para a sua primeira compra"
 description: "Cadeiras Ergonômicas para Iniciantes como escolher: Checklist indispensável para a sua primeira compra"
 pubDate: "2026-12-26"
-heroImage: "/images/cadeiras-ergonomicas-para-iniciantes-como-escolher-checklist-indispensavel-para-.jpg"
+heroImage: "https://images.pexels.com/photos/37468394/pexels-photo-37468394.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "iniciantes"
