@@ -2,7 +2,7 @@
 title: "Por que Cadeiras Ergonômicas para Iniciantes dúvidas frequentes geram tanto debate na internet?"
 description: "Por que Cadeiras Ergonômicas para Iniciantes dúvidas frequentes geram tanto debate na internet?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-cadeiras-ergonomicas-para-iniciantes-duvidas-frequentes-geram-tanto-deba.jpg"
+heroImage: "https://images.pexels.com/photos/31726669/pexels-photo-31726669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiraergonomica"
   - "confortoerectivo"

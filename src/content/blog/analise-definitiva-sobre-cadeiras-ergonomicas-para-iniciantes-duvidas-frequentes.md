@@ -2,7 +2,7 @@
 title: "Análise definitiva sobre Cadeiras Ergonômicas para Iniciantes dúvidas frequentes para quem trabalha em casa"
 description: "Análise definitiva sobre Cadeiras Ergonômicas para Iniciantes dúvidas frequentes para quem trabalha em casa"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-definitiva-sobre-cadeiras-ergonomicas-para-iniciantes-duvidas-frequentes.jpg"
+heroImage: "https://images.pexels.com/photos/30836165/pexels-photo-30836165.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "trabalho em casa"

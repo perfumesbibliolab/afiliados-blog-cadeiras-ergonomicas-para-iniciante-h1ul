@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Cadeiras Ergonômicas para Iniciantes dúvidas frequentes revelados"
 description: "Mitos e verdades sobre Cadeiras Ergonômicas para Iniciantes dúvidas frequentes revelados"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-cadeiras-ergonomicas-para-iniciantes-duvidas-frequentes-r.jpg"
+heroImage: "https://images.pexels.com/photos/31236091/pexels-photo-31236091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "conforto sentado"

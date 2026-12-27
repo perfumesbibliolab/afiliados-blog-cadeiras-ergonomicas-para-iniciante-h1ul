@@ -2,7 +2,7 @@
 title: "Cadeiras Ergonômicas para Iniciantes dúvidas frequentes: O que ninguém te conta antes de comprar"
 description: "Cadeiras Ergonômicas para Iniciantes dúvidas frequentes: O que ninguém te conta antes de comprar"
 pubDate: "2026-12-27"
-heroImage: "/images/cadeiras-ergonomicas-para-iniciantes-duvidas-frequentes-o-que-ninguem-te-conta-a.jpg"
+heroImage: "https://images.pexels.com/photos/31236092/pexels-photo-31236092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ergonomia"
   - "trabalho sedentario"

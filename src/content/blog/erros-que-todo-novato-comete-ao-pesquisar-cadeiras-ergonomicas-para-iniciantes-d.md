@@ -2,7 +2,7 @@
 title: "Erros que todo novato comete ao pesquisar Cadeiras Ergonômicas para Iniciantes dúvidas frequentes"
 description: "Erros que todo novato comete ao pesquisar Cadeiras Ergonômicas para Iniciantes dúvidas frequentes"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-que-todo-novato-comete-ao-pesquisar-cadeiras-ergonomicas-para-iniciantes-d.jpg"
+heroImage: "https://images.pexels.com/photos/30836157/pexels-photo-30836157.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cadeiras Ergonômicas para Iniciantes"
   - "Erros Comuns em Pesquisa de Produtos"

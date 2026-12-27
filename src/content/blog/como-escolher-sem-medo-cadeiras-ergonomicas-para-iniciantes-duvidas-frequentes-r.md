@@ -2,7 +2,7 @@
 title: "Como escolher sem medo: Cadeiras Ergonômicas para Iniciantes dúvidas frequentes respondidas"
 description: "Como escolher sem medo: Cadeiras Ergonômicas para Iniciantes dúvidas frequentes respondidas"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-sem-medo-cadeiras-ergonomicas-para-iniciantes-duvidas-frequentes-r.jpg"
+heroImage: "https://images.pexels.com/photos/1957477/pexels-photo-1957477.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "conforto no trabalho"

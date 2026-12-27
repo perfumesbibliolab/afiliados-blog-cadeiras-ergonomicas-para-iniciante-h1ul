@@ -2,7 +2,7 @@
 title: "Vale a pena investir em Cadeiras Ergonômicas para Iniciantes dúvidas frequentes hoje em dia?"
 description: "Vale a pena investir em Cadeiras Ergonômicas para Iniciantes dúvidas frequentes hoje em dia?"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-investir-em-cadeiras-ergonomicas-para-iniciantes-duvidas-frequentes-.jpg"
+heroImage: "https://images.pexels.com/photos/21325131/pexels-photo-21325131.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
 ---

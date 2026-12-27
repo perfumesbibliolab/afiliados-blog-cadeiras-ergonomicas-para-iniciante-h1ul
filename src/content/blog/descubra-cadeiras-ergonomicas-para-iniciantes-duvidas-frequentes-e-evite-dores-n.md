@@ -2,7 +2,7 @@
 title: "Descubra Cadeiras Ergonômicas para Iniciantes dúvidas frequentes e evite dores nas costas"
 description: "Descubra Cadeiras Ergonômicas para Iniciantes dúvidas frequentes e evite dores nas costas"
 pubDate: "2026-12-27"
-heroImage: "/images/descubra-cadeiras-ergonomicas-para-iniciantes-duvidas-frequentes-e-evite-dores-n.jpg"
+heroImage: "https://images.pexels.com/photos/5483245/pexels-photo-5483245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras-ergonomicas"
   - "iniciantes"
