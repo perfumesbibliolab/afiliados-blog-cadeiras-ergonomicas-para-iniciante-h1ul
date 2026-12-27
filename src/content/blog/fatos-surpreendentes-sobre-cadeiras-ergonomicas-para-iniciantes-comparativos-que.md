@@ -2,7 +2,7 @@
 title: "Fatos surpreendentes sobre Cadeiras Ergonômicas para Iniciantes comparativos que você ignorava."
 description: "Fatos surpreendentes sobre Cadeiras Ergonômicas para Iniciantes comparativos que você ignorava."
 pubDate: "2026-12-27"
-heroImage: "/images/fatos-surpreendentes-sobre-cadeiras-ergonomicas-para-iniciantes-comparativos-que.jpg"
+heroImage: "https://images.pexels.com/photos/5483052/pexels-photo-5483052.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "escolha de cadeira para escritório"

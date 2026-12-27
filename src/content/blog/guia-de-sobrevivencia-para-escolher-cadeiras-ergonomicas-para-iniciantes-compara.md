@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência para escolher Cadeiras Ergonômicas para Iniciantes comparativos sem arrependimento."
 description: "Guia de sobrevivência para escolher Cadeiras Ergonômicas para Iniciantes comparativos sem arrependimento."
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-sobrevivencia-para-escolher-cadeiras-ergonomicas-para-iniciantes-compara.jpg"
+heroImage: "https://images.pexels.com/photos/13047847/pexels-photo-13047847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "iniciantes"

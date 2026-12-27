@@ -2,7 +2,7 @@
 title: "Quanto custa realmente manter Cadeiras Ergonômicas para Iniciantes comparativos em bom estado?"
 description: "Quanto custa realmente manter Cadeiras Ergonômicas para Iniciantes comparativos em bom estado?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-realmente-manter-cadeiras-ergonomicas-para-iniciantes-comparativos-.jpg"
+heroImage: "https://images.pexels.com/photos/295480/pexels-photo-295480.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "economia de custo"

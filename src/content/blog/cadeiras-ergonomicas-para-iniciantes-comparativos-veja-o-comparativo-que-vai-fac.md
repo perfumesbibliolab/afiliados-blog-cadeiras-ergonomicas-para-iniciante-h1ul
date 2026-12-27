@@ -2,7 +2,7 @@
 title: "Cadeiras Ergonômicas para Iniciantes comparativos: veja o comparativo que vai facilitar sua escolha."
 description: "Cadeiras Ergonômicas para Iniciantes comparativos: veja o comparativo que vai facilitar sua escolha."
 pubDate: "2026-12-27"
-heroImage: "/images/cadeiras-ergonomicas-para-iniciantes-comparativos-veja-o-comparativo-que-vai-fac.jpg"
+heroImage: "https://images.pexels.com/photos/5483052/pexels-photo-5483052.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "iniciantes"

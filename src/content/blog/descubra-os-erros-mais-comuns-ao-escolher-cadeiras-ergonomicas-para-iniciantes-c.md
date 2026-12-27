@@ -2,7 +2,7 @@
 title: "Descubra os erros mais comuns ao escolher Cadeiras Ergonômicas para Iniciantes comparativos."
 description: "Descubra os erros mais comuns ao escolher Cadeiras Ergonômicas para Iniciantes comparativos."
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-os-erros-mais-comuns-ao-escolher-cadeiras-ergonomicas-para-iniciantes-c.jpg"
+heroImage: "https://images.pexels.com/photos/31726674/pexels-photo-31726674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "escolhacadeirageronomica"

@@ -2,7 +2,7 @@
 title: "Cadeiras Ergonômicas para Iniciantes comparativos: qual modelo vale o seu investimento?"
 description: "Cadeiras Ergonômicas para Iniciantes comparativos: qual modelo vale o seu investimento?"
 pubDate: "2026-12-26"
-heroImage: "/images/cadeiras-ergonomicas-para-iniciantes-comparativos-qual-modelo-vale-o-seu-investi.jpg"
+heroImage: "https://images.pexels.com/photos/31236091/pexels-photo-31236091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "iniciantes"

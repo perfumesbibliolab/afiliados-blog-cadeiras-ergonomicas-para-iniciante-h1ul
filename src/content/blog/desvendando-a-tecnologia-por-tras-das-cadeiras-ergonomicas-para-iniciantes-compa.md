@@ -2,7 +2,7 @@
 title: "Desvendando a tecnologia por trás das Cadeiras Ergonômicas para Iniciantes comparativos."
 description: "Desvendando a tecnologia por trás das Cadeiras Ergonômicas para Iniciantes comparativos."
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-a-tecnologia-por-tras-das-cadeiras-ergonomicas-para-iniciantes-compa.jpg"
+heroImage: "https://images.pexels.com/photos/31236092/pexels-photo-31236092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "escolha cadeiras ergonomicas"

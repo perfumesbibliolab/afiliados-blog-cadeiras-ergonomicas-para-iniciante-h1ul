@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre Cadeiras Ergonômicas para Iniciantes comparativos que ninguém te conta."
 description: "Mitos e verdades sobre Cadeiras Ergonômicas para Iniciantes comparativos que ninguém te conta."
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-cadeiras-ergonomicas-para-iniciantes-comparativos-que-nin.jpg"
+heroImage: "https://images.pexels.com/photos/31726674/pexels-photo-31726674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "confortoocupacional"

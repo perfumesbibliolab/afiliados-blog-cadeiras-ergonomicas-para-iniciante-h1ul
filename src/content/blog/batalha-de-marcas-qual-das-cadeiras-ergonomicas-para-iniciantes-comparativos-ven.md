@@ -2,7 +2,7 @@
 title: "Batalha de marcas: qual das Cadeiras Ergonômicas para Iniciantes comparativos vence o teste?"
 description: "Batalha de marcas: qual das Cadeiras Ergonômicas para Iniciantes comparativos vence o teste?"
 pubDate: "2026-12-27"
-heroImage: "/images/batalha-de-marcas-qual-das-cadeiras-ergonomicas-para-iniciantes-comparativos-ven.jpg"
+heroImage: "https://images.pexels.com/photos/8101610/pexels-photo-8101610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicaseconomicas"
   - "comparativodecadeiraseconomica"

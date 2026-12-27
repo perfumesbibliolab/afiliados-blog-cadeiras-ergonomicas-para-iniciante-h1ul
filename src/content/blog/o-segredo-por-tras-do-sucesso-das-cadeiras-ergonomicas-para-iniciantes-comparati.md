@@ -2,7 +2,7 @@
 title: "O segredo por trás do sucesso das Cadeiras Ergonômicas para Iniciantes comparativos revelado."
 description: "O segredo por trás do sucesso das Cadeiras Ergonômicas para Iniciantes comparativos revelado."
 pubDate: "2026-12-27"
-heroImage: "/images/o-segredo-por-tras-do-sucesso-das-cadeiras-ergonomicas-para-iniciantes-comparati.jpg"
+heroImage: "https://images.pexels.com/photos/13047847/pexels-photo-13047847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cadeira Ergonomica"
   - "Compras de Móveis"

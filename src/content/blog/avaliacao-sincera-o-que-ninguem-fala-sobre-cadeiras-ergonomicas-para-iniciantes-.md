@@ -2,7 +2,7 @@
 title: "Avaliação sincera: o que ninguém fala sobre Cadeiras Ergonômicas para Iniciantes comparativos."
 description: "Avaliação sincera: o que ninguém fala sobre Cadeiras Ergonômicas para Iniciantes comparativos."
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-sincera-o-que-ninguem-fala-sobre-cadeiras-ergonomicas-para-iniciantes-.jpg"
+heroImage: "https://images.pexels.com/photos/31236092/pexels-photo-31236092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras-ergonomicas"
   - "iniciantes-cadeiras"

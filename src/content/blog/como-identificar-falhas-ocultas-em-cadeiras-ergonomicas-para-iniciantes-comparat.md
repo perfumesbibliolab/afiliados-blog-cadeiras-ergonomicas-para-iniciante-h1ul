@@ -2,7 +2,7 @@
 title: "Como identificar falhas ocultas em Cadeiras Ergonômicas para Iniciantes comparativos antes de comprar."
 description: "Como identificar falhas ocultas em Cadeiras Ergonômicas para Iniciantes comparativos antes de comprar."
 pubDate: "2026-12-27"
-heroImage: "/images/como-identificar-falhas-ocultas-em-cadeiras-ergonomicas-para-iniciantes-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/5483052/pexels-photo-5483052.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "iniciantes"

@@ -2,7 +2,7 @@
 title: "Comparativo exclusivo: Cadeiras Ergonômicas para Iniciantes comparativos versus modelos tradicionais."
 description: "Comparativo exclusivo: Cadeiras Ergonômicas para Iniciantes comparativos versus modelos tradicionais."
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-exclusivo-cadeiras-ergonomicas-para-iniciantes-comparativos-versus-m.jpg"
+heroImage: "https://images.pexels.com/photos/31726663/pexels-photo-31726663.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "iniciante"

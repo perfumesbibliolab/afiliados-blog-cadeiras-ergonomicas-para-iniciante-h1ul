@@ -2,7 +2,7 @@
 title: "Evite prejuízos: o que analisar antes de adquirir Cadeiras Ergonômicas para Iniciantes comparativos."
 description: "Evite prejuízos: o que analisar antes de adquirir Cadeiras Ergonômicas para Iniciantes comparativos."
 pubDate: "2026-12-27"
-heroImage: "/images/evite-prejuizos-o-que-analisar-antes-de-adquirir-cadeiras-ergonomicas-para-inici.jpg"
+heroImage: "https://images.pexels.com/photos/31236089/pexels-photo-31236089.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "iniciantes"

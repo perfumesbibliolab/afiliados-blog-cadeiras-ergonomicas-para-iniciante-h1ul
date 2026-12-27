@@ -2,7 +2,7 @@
 title: "Por que as Cadeiras Ergonômicas para Iniciantes comparativos mudam a sua rotina de trabalho?"
 description: "Por que as Cadeiras Ergonômicas para Iniciantes comparativos mudam a sua rotina de trabalho?"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-as-cadeiras-ergonomicas-para-iniciantes-comparativos-mudam-a-sua-rotina-.jpg"
+heroImage: "https://images.pexels.com/photos/1957477/pexels-photo-1957477.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "saúde ocupacional"

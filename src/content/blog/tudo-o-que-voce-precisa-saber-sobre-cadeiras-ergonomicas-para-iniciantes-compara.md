@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber sobre Cadeiras Ergonômicas para Iniciantes comparativos em um só lugar."
 description: "Tudo o que você precisa saber sobre Cadeiras Ergonômicas para Iniciantes comparativos em um só lugar."
 pubDate: "2026-12-27"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-cadeiras-ergonomicas-para-iniciantes-compara.jpg"
+heroImage: "https://images.pexels.com/photos/8101610/pexels-photo-8101610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonomicas"
   - "conforto no trabalho"

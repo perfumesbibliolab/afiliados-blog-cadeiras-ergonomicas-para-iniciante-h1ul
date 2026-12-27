@@ -2,7 +2,7 @@
 title: "Dicas de ouro para extrair o máximo desempenho de Cadeiras Ergonômicas para Iniciantes comparativos."
 description: "Dicas de ouro para extrair o máximo desempenho de Cadeiras Ergonômicas para Iniciantes comparativos."
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-de-ouro-para-extrair-o-maximo-desempenho-de-cadeiras-ergonomicas-para-inic.jpg"
+heroImage: "https://images.pexels.com/photos/13047847/pexels-photo-13047847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "dicas"
   - "ouro"
