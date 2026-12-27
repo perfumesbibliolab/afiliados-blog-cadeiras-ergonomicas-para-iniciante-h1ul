@@ -2,7 +2,7 @@
 title: "Desvendando Cadeiras Ergonômicas para Iniciantes problemas e soluções técnicas explicadas para leigos"
 description: "Desvendando Cadeiras Ergonômicas para Iniciantes problemas e soluções técnicas explicadas para leigos"
 pubDate: "2026-12-27"
-heroImage: "/images/desvendando-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-tecnicas-e.jpg"
+heroImage: "https://images.pexels.com/photos/31726669/pexels-photo-31726669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras-ergonomicas"
   - "conforto-trabalho"

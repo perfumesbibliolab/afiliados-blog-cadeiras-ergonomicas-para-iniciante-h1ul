@@ -2,7 +2,7 @@
 title: "Revelações chocantes sobre Cadeiras Ergonômicas para Iniciantes problemas e soluções de ergonomia básica"
 description: "Revelações chocantes sobre Cadeiras Ergonômicas para Iniciantes problemas e soluções de ergonomia básica"
 pubDate: "2026-12-27"
-heroImage: "/images/revelacoes-chocantes-sobre-cadeiras-ergonomicas-para-iniciantes-problemas-e-solu.jpg"
+heroImage: "https://images.pexels.com/photos/11382771/pexels-photo-11382771.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cadeira Ergonomica"
   - "Iniciantes"

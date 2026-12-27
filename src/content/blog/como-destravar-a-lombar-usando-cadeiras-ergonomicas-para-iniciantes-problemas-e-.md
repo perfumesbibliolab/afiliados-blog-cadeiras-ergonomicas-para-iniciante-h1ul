@@ -2,7 +2,7 @@
 title: "Como destravar a lombar usando Cadeiras Ergonômicas para Iniciantes problemas e soluções em 7 dias"
 description: "Como destravar a lombar usando Cadeiras Ergonômicas para Iniciantes problemas e soluções em 7 dias"
 pubDate: "2026-12-27"
-heroImage: "/images/como-destravar-a-lombar-usando-cadeiras-ergonomicas-para-iniciantes-problemas-e-.jpg"
+heroImage: "https://images.pexels.com/photos/31726674/pexels-photo-31726674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "saúde da coluna vertebral"

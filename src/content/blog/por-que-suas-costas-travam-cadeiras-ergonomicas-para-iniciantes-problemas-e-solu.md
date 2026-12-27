@@ -2,7 +2,7 @@
 title: "Por que suas costas travam? Cadeiras Ergonômicas para Iniciantes problemas e soluções reveladas sem rodeios"
 description: "Por que suas costas travam? Cadeiras Ergonômicas para Iniciantes problemas e soluções reveladas sem rodeios"
 pubDate: "2026-12-27"
-heroImage: "/images/por-que-suas-costas-travam-cadeiras-ergonomicas-para-iniciantes-problemas-e-solu.jpg"
+heroImage: "https://images.pexels.com/photos/31726673/pexels-photo-31726673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonômica"
   - "saúde da coluna vertebral"

@@ -2,7 +2,7 @@
 title: "Testei na marra: Cadeiras Ergonômicas para Iniciantes problemas e soluções após 30 dias de uso intenso"
 description: "Testei na marra: Cadeiras Ergonômicas para Iniciantes problemas e soluções após 30 dias de uso intenso"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-na-marra-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-apos-3.jpg"
+heroImage: "https://images.pexels.com/photos/31726669/pexels-photo-31726669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonomicas"
   - "conforto trabalho"

@@ -2,7 +2,7 @@
 title: "A armadilha invisível em Cadeiras Ergonômicas para Iniciantes problemas e soluções para evitar lesões"
 description: "A armadilha invisível em Cadeiras Ergonômicas para Iniciantes problemas e soluções para evitar lesões"
 pubDate: "2026-12-27"
-heroImage: "/images/a-armadilha-invisivel-em-cadeiras-ergonomicas-para-iniciantes-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/18435547/pexels-photo-18435547.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "saudeeconforto"

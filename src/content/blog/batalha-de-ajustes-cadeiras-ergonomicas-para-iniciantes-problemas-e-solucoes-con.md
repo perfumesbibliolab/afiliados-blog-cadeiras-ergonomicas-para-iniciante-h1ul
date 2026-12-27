@@ -2,7 +2,7 @@
 title: "Batalha de ajustes: Cadeiras Ergonômicas para Iniciantes problemas e soluções contra a dor crônica"
 description: "Batalha de ajustes: Cadeiras Ergonômicas para Iniciantes problemas e soluções contra a dor crônica"
 pubDate: "2026-12-27"
-heroImage: "/images/batalha-de-ajustes-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-con.jpg"
+heroImage: "https://images.pexels.com/photos/31726674/pexels-photo-31726674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonomicas"
   - "postura saudável"

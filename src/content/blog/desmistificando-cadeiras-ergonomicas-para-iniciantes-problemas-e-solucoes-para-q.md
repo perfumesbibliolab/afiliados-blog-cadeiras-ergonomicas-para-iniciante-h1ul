@@ -2,7 +2,7 @@
 title: "Desmistificando Cadeiras Ergonômicas para Iniciantes problemas e soluções para quem passa 8 horas sentado"
 description: "Desmistificando Cadeiras Ergonômicas para Iniciantes problemas e soluções para quem passa 8 horas sentado"
 pubDate: "2026-12-27"
-heroImage: "/images/desmistificando-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-para-q.jpg"
+heroImage: "https://images.pexels.com/photos/31726674/pexels-photo-31726674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "desmistificando"
   - "cadeiras"

@@ -2,7 +2,7 @@
 title: "Manual de sobrevivência para Cadeiras Ergonômicas para Iniciantes problemas e soluções corrigidas em tempo recorde"
 description: "Manual de sobrevivência para Cadeiras Ergonômicas para Iniciantes problemas e soluções corrigidas em tempo recorde"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-de-sobrevivencia-para-cadeiras-ergonomicas-para-iniciantes-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/31726669/pexels-photo-31726669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "postura correta"

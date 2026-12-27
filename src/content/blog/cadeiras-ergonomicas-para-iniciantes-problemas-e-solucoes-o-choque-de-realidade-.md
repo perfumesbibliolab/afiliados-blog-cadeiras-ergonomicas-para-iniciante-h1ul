@@ -2,7 +2,7 @@
 title: "Cadeiras Ergonômicas para Iniciantes problemas e soluções: O choque de realidade ao trocar a cadeira de jantar pela primeira profissional"
 description: "Cadeiras Ergonômicas para Iniciantes problemas e soluções: O choque de realidade ao trocar a cadeira de jantar pela primeira profissional"
 pubDate: "2026-12-27"
-heroImage: "/images/cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-o-choque-de-realidade-.jpg"
+heroImage: "https://images.pexels.com/photos/13047847/pexels-photo-13047847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "conforto no trabalho"

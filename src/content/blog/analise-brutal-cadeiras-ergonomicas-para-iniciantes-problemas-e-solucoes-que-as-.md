@@ -2,7 +2,7 @@
 title: "Análise brutal: Cadeiras Ergonômicas para Iniciantes problemas e soluções que as lojas omitem de você"
 description: "Análise brutal: Cadeiras Ergonômicas para Iniciantes problemas e soluções que as lojas omitem de você"
 pubDate: "2026-12-27"
-heroImage: "/images/analise-brutal-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-que-as-.jpg"
+heroImage: "https://images.pexels.com/photos/31726673/pexels-photo-31726673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "saúde do trabalhador"

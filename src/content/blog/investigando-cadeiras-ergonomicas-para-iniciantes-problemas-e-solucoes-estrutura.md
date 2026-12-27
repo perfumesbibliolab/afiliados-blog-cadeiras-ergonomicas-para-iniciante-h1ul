@@ -2,7 +2,7 @@
 title: "Investigando Cadeiras Ergonômicas para Iniciantes problemas e soluções estruturais antes de raspar seu cartão"
 description: "Investigando Cadeiras Ergonômicas para Iniciantes problemas e soluções estruturais antes de raspar seu cartão"
 pubDate: "2026-12-27"
-heroImage: "/images/investigando-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-estrutura.jpg"
+heroImage: "https://images.pexels.com/photos/31726669/pexels-photo-31726669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "iniciantes"

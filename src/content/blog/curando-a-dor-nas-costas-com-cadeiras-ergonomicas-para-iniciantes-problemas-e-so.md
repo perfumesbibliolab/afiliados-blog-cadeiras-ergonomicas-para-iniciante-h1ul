@@ -2,7 +2,7 @@
 title: "Curando a dor nas costas com Cadeiras Ergonômicas para Iniciantes problemas e soluções que funcionam na prática"
 description: "Curando a dor nas costas com Cadeiras Ergonômicas para Iniciantes problemas e soluções que funcionam na prática"
 pubDate: "2026-12-27"
-heroImage: "/images/curando-a-dor-nas-costas-com-cadeiras-ergonomicas-para-iniciantes-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/31726673/pexels-photo-31726673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "conforto ao trabalhar sentado"

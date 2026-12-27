@@ -2,7 +2,7 @@
 title: "Socorro, minha lombar dói! Cadeiras Ergonômicas para Iniciantes problemas e soluções sob a ótica da fisioterapia"
 description: "Socorro, minha lombar dói! Cadeiras Ergonômicas para Iniciantes problemas e soluções sob a ótica da fisioterapia"
 pubDate: "2026-12-27"
-heroImage: "/images/socorro-minha-lombar-doi-cadeiras-ergonomicas-para-iniciantes-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/31726673/pexels-photo-31726673.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeirasergonomicas"
   - "dorlombar"

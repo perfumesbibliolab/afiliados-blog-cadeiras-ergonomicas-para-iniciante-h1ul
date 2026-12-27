@@ -2,7 +2,7 @@
 title: "Será que vale o investimento? Cadeiras Ergonômicas para Iniciantes problemas e soluções posturais na mira"
 description: "Será que vale o investimento? Cadeiras Ergonômicas para Iniciantes problemas e soluções posturais na mira"
 pubDate: "2026-12-27"
-heroImage: "/images/sera-que-vale-o-investimento-cadeiras-ergonomicas-para-iniciantes-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/295480/pexels-photo-295480.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cadeiras Ergonômicas"
   - "Postura Correta"

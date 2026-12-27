@@ -2,7 +2,7 @@
 title: "Erros crassos que novatos cometem ao ajustar Cadeiras Ergonômicas para Iniciantes problemas e soluções definitivas"
 description: "Erros crassos que novatos cometem ao ajustar Cadeiras Ergonômicas para Iniciantes problemas e soluções definitivas"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-crassos-que-novatos-cometem-ao-ajustar-cadeiras-ergonomicas-para-iniciante.jpg"
+heroImage: "https://images.pexels.com/photos/36763339/pexels-photo-36763339.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "ajustes cadeira"

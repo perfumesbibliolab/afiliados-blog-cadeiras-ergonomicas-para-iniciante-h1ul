@@ -2,7 +2,7 @@
 title: "Mitos absurdos sobre Cadeiras Ergonômicas para Iniciantes problemas e soluções reais que ninguém conta"
 description: "Mitos absurdos sobre Cadeiras Ergonômicas para Iniciantes problemas e soluções reais que ninguém conta"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-absurdos-sobre-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-r.jpg"
+heroImage: "https://images.pexels.com/photos/7511743/pexels-photo-7511743.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "saúde do trabalhador"

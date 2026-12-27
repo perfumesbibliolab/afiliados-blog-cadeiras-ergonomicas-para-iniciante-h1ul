@@ -2,7 +2,7 @@
 title: "Radiografia de Cadeiras Ergonômicas para Iniciantes problemas e soluções na adaptação de primeira viagem"
 description: "Radiografia de Cadeiras Ergonômicas para Iniciantes problemas e soluções na adaptação de primeira viagem"
 pubDate: "2026-12-27"
-heroImage: "/images/radiografia-de-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-na-adap.jpg"
+heroImage: "https://images.pexels.com/photos/31236091/pexels-photo-31236091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeira ergonomica"
   - "conforto ao trabalhar"

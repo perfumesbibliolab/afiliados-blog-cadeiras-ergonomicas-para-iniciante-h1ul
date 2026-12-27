@@ -2,7 +2,7 @@
 title: "Pare de sofrer: Cadeiras Ergonômicas para Iniciantes problemas e soluções para quem trabalha em home office"
 description: "Pare de sofrer: Cadeiras Ergonômicas para Iniciantes problemas e soluções para quem trabalha em home office"
 pubDate: "2026-12-27"
-heroImage: "/images/pare-de-sofrer-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-para-qu.jpg"
+heroImage: "https://images.pexels.com/photos/28461054/pexels-photo-28461054.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "home office"
   - "cadeira ergonomica"

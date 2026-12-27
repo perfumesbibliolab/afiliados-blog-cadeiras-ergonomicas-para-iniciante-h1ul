@@ -2,7 +2,7 @@
 title: "Entenda de vez Cadeiras Ergonômicas para Iniciantes problemas e soluções antes de comprar sua primeira unidade"
 description: "Entenda de vez Cadeiras Ergonômicas para Iniciantes problemas e soluções antes de comprar sua primeira unidade"
 pubDate: "2026-12-27"
-heroImage: "/images/entenda-de-vez-cadeiras-ergonomicas-para-iniciantes-problemas-e-solucoes-antes-d.jpg"
+heroImage: "https://images.pexels.com/photos/31236092/pexels-photo-31236092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cadeiras ergonômicas"
   - "benefícios das cadeiras ergonômicas"
